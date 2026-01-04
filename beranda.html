@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Perpustakaan Komik</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">📚 KOMIK-APP</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="beranda.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="transaksi.html">Transaksi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="profil.html">Profil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-warning fw-bold" href="index.html">Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="container mt-5 pb-5">
+        
+        <!-- Welcome Section -->
+        <div class="welcome-section card">
+            <div class="card-body">
+                <h1 class="display-5 fw-bold mb-3">✨ Selamat Datang di Perpustakaan Komik!</h1>
+                <p class="lead">Sistem Manajemen Peminjaman Komik Digital</p>
+                <hr class="my-4">
+                
+                <!-- Statistics Cards -->
+                <div class="row g-4 mt-4">
+                    <div class="col-md-4">
+                        <div class="stat-box card">
+                            <div class="card-body">
+                                <div class="stat-icon">📖</div>
+                                <h3>15</h3>
+                                <p>Koleksi Komik</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="stat-box card">
+                            <div class="card-body">
+                                <div class="stat-icon">✅</div>
+                                <h3>Aktif</h3>
+                                <p>Status Sistem</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="stat-box card">
+                            <div class="card-body">
+                                <div class="stat-icon">⚡</div>
+                                <h3>Real-time</h3>
+                                <p>Log Transaksi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- User Guide -->
+        <div class="mt-5">
+            <h2 class="fw-bold text-primary mb-4">📋 Panduan Penggunaan</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="guide-card card">
+                        <div class="card-body">
+                            <div class="guide-number">1</div>
+                            <h5>Login ke Sistem</h5>
+                            <p>Gunakan username <strong>cella</strong> dan password <strong>2026</strong></p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="guide-card card">
+                        <div class="card-body">
+                            <div class="guide-number">2</div>
+                            <h5>Pilih Menu Transaksi</h5>
+                            <p>Lihat daftar komik yang tersedia untuk dipinjam</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="guide-card card">
+                        <div class="card-body">
+                            <div class="guide-number">3</div>
+                            <h5>Pilih Komik</h5>
+                            <p>Klik tombol "Pilih" pada komik yang ingin dipinjam</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="guide-card card">
+                        <div class="card-body">
+                            <div class="guide-number">4</div>
+                            <h5>Isi Form Peminjaman</h5>
+                            <p>Lengkapi nama peminjam, jumlah, dan tanggal pinjam</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Features Section -->
+        <div class="card mt-5">
+            <div class="card-header">
+                <h5 class="mb-0">🌟 Fitur Sistem</h5>
+            </div>
+            <div class="card-body">
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <div class="feature-icon">🔒</div>
+                        <h6 class="fw-bold">Keamanan Data</h6>
+                        <p class="text-muted small">Login terproteksi</p>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="feature-icon">📊</div>
+                        <h6 class="fw-bold">Manajemen Stok</h6>
+                        <p class="text-muted small">Update otomatis</p>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="feature-icon">⏰</div>
+                        <h6 class="fw-bold">Validasi Tanggal</h6>
+                        <p class="text-muted small">Cegah tanggal lampau</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Creator Info -->
+        <div class="card mt-5 text-center">
+            <div class="card-body p-4">
+                <p class="mb-1">
+                    <strong>Dibuat oleh:</strong> Marcella Audiya Putri
+                </p>
+                <p class="mb-0">
+                    <strong>NIM:</strong> 251011701043 | <strong>Tahun:</strong> 2026
+                </p>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
